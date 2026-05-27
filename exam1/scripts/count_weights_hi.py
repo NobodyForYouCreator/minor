@@ -1,5 +1,5 @@
 import matplotlib.pyplot as plt
-import analisys
+import exam1.scripts.analisys as analisys
 from scipy.stats import spearmanr, pearsonr
 import numpy as np
 

@@ -1,4 +1,4 @@
-import analisys
+import exam1.scripts.analisys as analisys
 from scipy.stats import kruskal, spearmanr
 import numpy as np
 import pandas as pd

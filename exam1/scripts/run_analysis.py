@@ -1,8 +1,8 @@
-from analisys import PoemAnalysis
+from exam1.scripts.analisys import PoemAnalysis
 
-from HorrorIndex import run_horror_index_analysis
-from CheckHypotyses import run_test_analysis
-from visualise import run
+from exam1.scripts.HorrorIndex import run_horror_index_analysis
+from exam1.scripts.CheckHypotyses import run_test_analysis
+from exam1.scripts.visualise import run
 
 from datetime import datetime
 
