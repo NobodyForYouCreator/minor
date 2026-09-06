@@ -1,0 +1,6 @@
+speaker,quote_count,token_count,content_token_count,type_count,content_type_count,ttr,content_ttr,mean_len,median_len,max_len
+allen,132,1189,473,443,336,0.3726,0.7104,9.01,6.0,46
+arthur,167,2492,1029,790,661,0.317,0.6424,14.92,8,108
+billy,268,3690,1456,951,822,0.2577,0.5646,13.77,7.0,97
+ragen,134,1853,851,656,535,0.354,0.6287,13.83,7.0,100
+tommy,84,819,327,325,232,0.3968,0.7095,9.75,6.0,60

@@ -1,0 +1,786 @@
+quote_id,quote_start,quote_end,final_speaker,quote,quote_word_count
+q0001,157,159,billy,"“ used """,1
+q0010,1037,1045,billy,"“ threatening , abusing and sodomizing him . ”",5
+q0014,1853,1856,billy,“ lost time ”,2
+q0016,2178,2187,billy,“ He just ca n’t be faking this . ”,8
+q0017,2468,2470,billy,“ Billy ”,1
+q0018,2487,2492,billy,"“ the unfused Billy , ”",3
+q0019,2494,2498,billy,“ Billy - U. ”,2
+q0067,7312,7357,billy,"” Boxerbaum pointed to a large painting of what seemed to be a queen or an eighteenthcentury aristocratic lady dressed in a blue gown with lace trim , sitting beside a piano and holding sheet music . The detail was amazing , it was signed “",41
+q0069,7368,7397,billy,"” Kleberg said . He glanced at the other canvases lined up against the wall , the brushes , the tubes of paint . Boxerbaum slapped his forehead . “",23
+q0071,7452,7461,billy,"” He looked up at her , dazed . “",6
+q0072,7464,7469,billy,” he mumbled . ^ “,2
+q0074,7490,7496,billy,"” she said , smiling , “",3
+q0075,7503,7510,billy,” Boxerbaum walked up to Milligan . “,5
+q0079,7607,7618,billy,“ What ’s goin on ? Did I hurt anybody ? ”,8
+q0081,7636,7645,billy,“ I hope I did n’t hurt anybody . ”,8
+q0082,7658,7673,billy,“ Do n’t kick that box in there . You ’ll blow it up . ”,13
+q0096,8092,8098,billy,“ Did I do that ? ”,4
+q0097,8102,8117,billy,"“ Did I hurt anyone ? If I hurt someone , I ’m sorry . ”",11
+q0102,8254,8264,billy,“ I ’ll do it . Is that okay ? ”,7
+q0113,9259,9292,billy,"“ they ’s gon na beat you to death . You c’n jus ’ take my word , ’cause I been in the joint many times . You evah been locked up ? ”",28
+q0114,9296,9313,billy,“ That ’s why I do n’t like it That ’s why I like to leave . ”,16
+q0119,9677,9690,billy,"“ I do n’t know anything about what they say I did , ”",12
+q0120,9694,9706,billy,“ I do n’t remember . They just came in and — ”,10
+q0124,9768,9846,billy,"“ Hey , do n’t go into it ! The walls around here have ears . And when they ’ve got you upstairs , be careful . The police have lots of tricks . Do n’t talk to anyone . Even other prisoners . Some of them could be plants . There are always guys around waiting to pick up information to sell to somebody . If you want a fair trial , keep your mouth shut . ”",67
+q0152,11256,11269,billy,"“ He ’s not going to live long enough to stand trial , ”",11
+q0165,11505,11516,billy,"“ They ’re going to send me back to Lebanon , ”",9
+q0292,15180,15197,billy,“ J do n’t remember what they said I did . I do n’t know anything . ”,16
+q0353,26041,26045,allen,"” Wilbur said , “",2
+q0359,26303,26312,arthur,"“ It is very dangerous to waken him , ”",7
+q0360,26316,26325,arthur,"“ He s quite suicidal , you know . ”",6
+q0361,26326,26356,arthur,"“ Its very important that Dr. Harding get to meet him . The outcome of the trial could depend upon it . Freedom and treatment , or else prison . ”",25
+q0362,26368,26414,arthur,"“ Well , really , I ’m not the one to decide . Since we are in a prison — a hostile environment — Ragen is dominant , and only he makes the final decision about who does and does not come on the spot . ”",38
+q0375,26690,26721,ragen,“ Arthur asks my opinion . And I am opposed . Is my right as protector to decide who comes on spot . Not possible for Billy to come out . ”,26
+q0377,26728,26754,ragen,"“ You are doctor , no ? Let me put it this vay . Is impossible because if Billy vakes , he vill kill himself . ”",20
+q0378,26755,26764,ragen,“ How can you be sure of that ? ”,7
+q0380,26799,26805,ragen,“ What are your responsibilities ? ”,4
+q0381,26806,26816,ragen,"“ To protect all , especially the young ones . ”",7
+q0383,26850,26859,ragen,“ Not exactly true . David feels pain . ”,6
+q0384,26860,26869,ragen,“ And you let David take the pain ? ”,7
+q0386,26876,26895,ragen,"“ A big , strong man like you , letting a child bear all that pain and suffering ? ”",15
+q0387,26896,26906,ragen,"“ Dr. Vilbur , I am not one to — ”",7
+q0388,26907,26988,ragen,"“ You ought to be ashamed of yourself , Ragen . Now , I do n’t think you should set yourself up as an authority . I am a medical doctor , and I have treated cases like this before . I think / should be the one to decide if Billy can come out — certainly not someone who lets a defenseless child bear the pain when he is around to take some of it on his own shoulders . ”",72
+q0405,27586,27624,billy,"“ You re very much alive , Billy , and we know you ’re having problems and you need help . You do need help , do n’t you ? ’ He nodded , wide - eyed . “",29
+q0419,27864,27868,billy,” said Wilbur . “,2
+q0420,27878,27884,billy,” He looked around wildly . “,4
+q0422,27917,27921,billy,” Wilbur said . “,2
+q0435,28521,28527,tommy,“ That ’s county property . ”,4
+q0436,28545,28550,tommy,“ Fuck county property . ”,3
+q0451,29068,29074,tommy,“ What ’s the matter ? ”,4
+q0454,29105,29111,tommy,“ What does that mean ? ”,4
+q0456,29124,29192,tommy,"“ Either at some future time you ’ll be declared competent , and a trial date will be set ; or after a certain period you ’ll be ruled incompetent to stand trial , and the charges will be dismissed . The prosecution agreed to it , and Judge Flowers has ordered you removed from here and sent to Harding Hospital next week . On one condition . ”",60
+q0457,29196,29203,tommy,“ There ’s always a condition . ”,5
+q0469,29681,29686,tommy,“ Why should I ? ”,3
+q0472,29712,29721,tommy,"“ You been okay to me , Sergeant , ”",6
+q0473,29725,29737,tommy,“ but I do n’t give up my secrets that easy . ”,11
+q0474,29738,29753,tommy,“ Look at it this way . You could help save someone ’s life . ”,12
+q0475,29767,29772,tommy,“ How ’s that ? ”,3
+q0476,29773,29837,tommy,"“ You ’re not sick , I know that . But we ’ve got other people in here who are . We put them in straits to protect them . If they got out , they might kill themselves . If you show me how you do it , we could prevent other people from doing it . You ’d be saving fives . ”",54
+q0486,31569,31573,billy,“ mini - group ”,2
+q0498,33279,33289,allen,"“ Some people call themselves Napoleon or Jesus Christ , ”",8
+q0499,33293,33345,allen,"“ But its different if I and the staff do it — call you Danny one day and Arthur or Ragen or Tommy or Allen another time . I suggest that to the staff and to the patients , all your personalities answer to the name of Billy , while in — ”",46
+q0500,33346,33361,allen,"“ They ’re not ‘ personalities , ’ Dr. George . They ’re people . ”",9
+q0501,33362,33370,allen,“ Why do you make the distinction ? ”,6
+q0502,33371,33390,allen,"“ When you call them personalities , it ’s as if you do n’t think they ’re real . ”",17
+q0516,33836,33841,billy,” Nurse Jaeger called . “,3
+q0517,33852,33933,ragen,"” In the nurses ’ notes for April 9 , 1979 , Nurse Yaeger wrote : Mr. Milligan — found in his bathroom with female peer — light off — When questioned about this stated he needed to be alone to talk to her about something he found out he did — Related with questioning that during his psychological testing this evening with Mrs. Turner , he learned he had raped three women . Became very tearful , saying he wanted “",67
+q0518,33940,34023,ragen,"” Dr. George called — incident explained . Placed in special care room and on special precautions . Few minutes later patient observed sitting on bed with bathrobe tie in hand . Still tearful , saying he wanted to kill them . After speaking to him for a while he gave up bathrobe tie . Prior to doing this placed around neck . In her testing , Dorothy Turner discovered significant IQ variation among the different personalities : VERBAL IQ PERFORMANCE FULL SCALE Allen",73
+q0527,34671,34678,allen,"“ Its Billy ’s real father , ”",5
+q0528,34682,34696,allen,"“ He was a comedian and a master of ceremonies in Miami , Florida ,",12
+q0530,34731,34756,billy,"” Allen threw down his pencil in disgust at still having Billy get credit for his artwork , and looked up at the clock . “",22
+q0531,34771,34809,billy,"” The next day he talked to Nurse Yaeger about the treatment , complaining that it was all wrong . When she told him he was interfering with the staff and the patients , he became upset . “",33
+q0532,34824,34828,billy,” he said . “,2
+q0573,36345,36353,billy,“ Do you know where you are ? ”,6
+q0577,36417,36421,billy,“ Who will ? ”,2
+q0578,36434,36439,billy,“ What ’s that ? ”,3
+q0580,36484,36490,tommy,"“ That thing frightened him , ”",4
+q0581,36496,36506,tommy,“ I explained it was a videotape recorder and — ”,8
+q0582,36510,36522,tommy,“ He probaoly did n’t know what you were talking about . ”,11
+q0599,37022,37026,ragen,"“ All right , ”",2
+q0600,37030,37039,ragen,“ how does a lesbian rape another girl ? ”,7
+q0609,37236,37239,ragen,“ Sorry ! ”,1
+q0612,37310,37316,arthur,"“ Blast you , madam ! ”",3
+q0613,37320,37325,arthur,“ Leave us alone ! ”,3
+q0617,37432,37437,arthur,"“ I must interrupt , ”",3
+q0618,37441,37463,arthur,"“ but I have always felt that physical love is illogical and anachronistic , considering the most recent advancements in scientific — ”",19
+q0622,37507,37512,ragen,"“ Look , bitch ! ”",2
+q0623,37516,37554,ragen,“ I do not care who or vat you are . If you so much as speak to another person on this unit — or to any other person again — I vill make sure you die . ”,33
+q0624,37555,37559,arthur,"“ One moment , ”",2
+q0625,37563,37583,arthur,“ You do not make those decisions at Harding . Here I am dominant . You listen to me . ”,16
+q0627,37599,37713,ragen,"“ By no means . I will handle it . But you are not the one to tell her she can no longer take the spot . You have nothing to say about it . You were idiotic enough to allow her to steal that time from you . You had not enough control . Your stupid vodka and marijuana and amphetamines made you so vulnerable that you put Billy ’s and everyone else ’s life in danger . Yes , Adalana did it . But the responsibility was yours , because you are the protector . And when you became vulnerable , you put not only yourself but everyone else in danger . ”",100
+q0628,37741,37746,arthur,"“ Having said that , ”",3
+q0633,38046,38056,allen,"“ Hi , Marlene . How ’ve you been ? ”",6
+q0634,38064,38075,allen,“ Marlene is the name of Tommy ’s girl friend . ”,9
+q0651,38995,39003,allen,"“ Jesus , what ’s that for ? ”",5
+q0652,39007,39022,allen,“ In garden this morning you permit that big mouth to offend a lady . ”,13
+q0653,39023,39033,allen,"“ Well , it ’s none of my doing . ”",7
+q0654,39034,39056,allen,“ You know rules . You do not stand by and see voman or child hurt or offended vithout taking action . ”,19
+q0655,39057,39067,allen,"“ Well , why did n’t you do something ? ”",8
+q0656,39068,39098,allen,"“ I vas not on spot . It vas your responsibility . Remember that , or next time ven you are coming on spot , I break your head . ”",24
+q0657,39121,39127,allen,Watch your goddamned mouth ! ” 39267 39281 39255 39255 she -1 They worry more about that rapist than they do about his victims . ”,17
+q0667,39800,39826,allen,“ You ver going to show off . To show you are talented artist . But now is more important for Billy to have therapy . ”,22
+q0669,39872,39879,arthur,"“ You ’ve been quite argumentative , ”",5
+q0670,39883,39912,arthur,"“ Creating dissension . Because of you , Dr. Pugliese dropped us from group therapy . Your constant manipulation has created hostility in many of the Wakefield staff . ”",24
+q0672,39949,39963,arthur,"“ I ’ve been planning to let Billy take the spot more frequently , ”",12
+q0673,39967,39987,arthur,"“ After he meets Dr. George , it will be time for Billy to meet the rest of us . ”",17
+q0675,40095,40104,billy,"“ I do n’t know anything about it , ”",8
+q0676,40114,40139,billy,“ You did n’t know you were going to come up and meet with me here ? When did you come on the spot ? ”,23
+q0677,40144,40148,billy,“ The spot ? ”,2
+q0679,40166,40179,billy,“ When that guy came and told me to come with him . ”,11
+q0680,40180,40190,billy,“ What did you think was going to happen ? ”,8
+q0681,40191,40210,billy,“ He told me I was gon na go see a doctor . I did n’t know why . ”,17
+q0699,40553,40556,billy,"“ Yeah , ”",1
+q0700,40560,40566,billy,“ Like from another country . ”,4
+q0704,40648,40656,billy,“ What are they doiri in there ? ”,6
+q0705,40657,40682,billy,“ What are they saying to you ? That might help us to understand . Are they giving you directions or guidance or counsel ? ”,21
+q0707,40705,40713,billy,“ Referring to whom ? To me ? ”,5
+q0708,40714,40719,billy,“ I guess so . ”,3
+q0709,40720,40742,billy,"“ When I ’m not with you , when you ’re alone , do you hear them talking to you too ? ”",18
+q0710,40746,40759,billy,“ Kinda like they ’re talking about me . With other people . ”,10
+q0711,40760,40788,billy,"“ Do they act as if they need to protect you ? Talk about you to other people , but as if they need to shield you ? ”",24
+q0712,40789,40799,billy,“ I think they make me go to sleep . ”,8
+q0713,40800,40810,billy,“ When do they make you go to sleep ? ”,8
+q0714,40811,40818,billy,“ When I get too upset . ”,5
+q0715,40819,40878,billy,"“ Do you feel it ’s when you ca n’t handle the upset ? Because that ’s one of the reasons people go to sleep , to get away from whatever ’s upsetting them . Do you feel as if you ’re getting strong enough now so that they would n’t have to be so protective of you ? ”",56
+q0723,40975,40984,billy,“ Even though you did n’t know it . ”,8
+q0724,40994,41000,billy,“ But if I go to “,5
+q0732,41129,41140,billy,“ How come I do n’t know the other side ? ”,10
+q0734,41159,41206,billy,“ that prevents you from taking the actions that are necessary to protect you . Somehow it ’s too frightening for you to do this . And so you have to go to sleep in order for that side of you to take those corrective actions . ”,43
+q0736,41234,41250,billy,“ There must have been things that frightened you terribly when you were very small . ”,14
+q0737,41259,41273,billy,“ I do n’t want to think about those things . They hurt . ”,12
+q0738,41274,41299,billy,“ But you were asking me why you had to go to sleep when there were situations you were afraid of being hurt in . ”,23
+q0739,41310,41320,billy,“ How ’d I get here in this hospital ? ”,8
+q0740,41321,41376,billy,"“ Mrs. Turner , Dr. Karolin and Dr. Wilbur felt that perhaps if you came to the hospital , you would n’t have to go to sleep . That you ’d be able to learn how to deal with problems and frightening experiences , and that you ’d be able to deal with them . ”",50
+q0741,41379,41388,billy,“ You mean you guys c’n do that ? ”,8
+q0742,41392,41412,billy,“ We certainly would like to try to help you do that . Would you like us to try ? ”,17
+q0743,41422,41434,billy,"“ You mean , you ’ll get these people outta me ? ”",9
+q0750,41612,41621,billy,"“ I always got put in a box , ”",7
+q0751,41629,41637,billy,“ Does he know I ’m here ? ”,6
+q0754,41647,41667,billy,“ I ’ve had no contact with him . I do n’t know if he knows you ’re here . ”,18
+q0756,41751,41776,allen,“ Billy ’s asleep . Arthur did n’t even put him to sleep . He just went to sleep because he started remembering again . ”,22
+q0757,41777,41791,allen,"“ Talking about those things was just too difficult , is that right ? ”",11
+q0758,41792,41799,allen,“ What was you talking about ? ”,5
+q0759,41800,41804,allen,“ About Chalmer . ”,2
+q0762,41832,41865,allen,“ I told Billy that I would like to video - record . I explained to him about it . He said it was okay . What made you come here now ? ”,27
+q0769,42076,42079,arthur,"“ Yes , ”",1
+q0770,42091,42098,arthur,“ Easily frightened . Very paranoid . ”,4
+q0771,42129,42138,arthur,"“ You touched a memory of the past , ”",7
+q0772,42147,42197,arthur,"“ and that ’s the first thing that popped into his mind . Common fear triumphed as well , and that was more than enough to put him to sleep . There was nothing I could do to control it . I let him wake up before he came — ”",44
+q0773,42198,42212,arthur,“ Are you aware of all that he says when he ’s awake ? ”,12
+q0777,42513,42528,billy,“ A part of you is Arthur . Would you like to meet him ? ”,12
+q0778,42551,42561,billy,“ No . It makes me want to sleep . ”,7
+q0779,42562,42601,billy,"“ Billy , I think if you tried real hard , you could stay awake when Arthur comes out and talks . You could hear what he says , and then you ’d understand what your problem is . ”",33
+q0780,42602,42607,billy,“ That ’s scary . ”,3
+q0781,42609,42615,billy,“ Will you trust me ? ”,4
+q0782,42619,42684,billy,"“ All right then . While you ’re sitting there , Arthur is going to come on the spot and talk to me . You wo n’t go to sleep . You ’ll hear everything he says , and you ’ll remember . Just the way some of the others do . You ’ll be off the spot , but you ’ll remain conscious . ”",56
+q0783,42685,42709,billy,"“ What ’s ‘ the spot ’ ? You said that last time , but you did n’t tell me what it is . ”",19
+q0784,42710,42729,billy,“ That s Arthur ’s explanation of what happens when one of your inner people comes out into the reality,19
+q0788,42837,42847,arthur,"” Billy said , and his knees stopped jiggling . “",7
+q0789,42857,42861,arthur,” Harding said . “,2
+q0790,42890,42951,billy,"” Harding felt his pa ) ms moisten . As his patient ’s eyes opened , the expression changed from Billy ’s frown to Arthur ’s heavy - lidded haughty gaxe . And out came the voice he had heard the day before : clipped upper - class British speech out of a tightly clenched jaw , lips barely moving . “",51
+q0791,42981,43002,billy,"” Instantly Billy ’s facial expression changed , eyes opened wide . He looked around , startled , and asked , “",15
+q0792,43012,43019,billy,” He switched again to Arthur . “,5
+q0799,43376,43408,billy,"” Billy nodded . And then his eyes went wide as his attention turned inward . He nodded several times , and then he looked up at Dr. George in astonishment . “",27
+q0807,44353,44359,allen,"“ Everyone understands it now , ”",4
+q0808,44363,44373,allen,“ Fusion is just mixing the Kool - Aid . ”,7
+q0810,44444,44452,allen,"“ But we ’re working on it , ”",6
+q0832,45131,45136,arthur,"“ But Adalana was , ”",3
+q0834,45183,45204,arthur,“ She ’s been banished from the spot forever for what she did . There can be no further exceptions . ”,18
+q0837,45247,45257,arthur,“ You will never plead insanity on my behalf . ”,8
+q0839,45269,45275,arthur,"“ I am not insane , ”",4
+q0840,45279,45286,arthur,“ and that ends the discussion . ”,5
+q0854,46046,46053,billy,“ experience her terror and pain ... ”,5
+q0874,47389,47405,billy,"“ That ’s the way it has to be , ma’am . I ’m sorry . ”",13
+q0879,47859,47867,billy,“ put the monkey on my back . ”,6
+q0894,48267,48280,arthur,"“ He is sufficiently fused , however , to go to trial , ”",9
+q0895,48285,48353,arthur,"“ Billy now understands the nature of the charges against him , and he can cooperate in his own defense . But Ragen and I have stood apart . As you can see , this is a hostile place and Ragen is dominant . But if Billy is n’t moved from here to a hospital , I ca n’t guarantee that he ’ll stay even partially fused . ”",62
+q0898,48589,48631,billy,"“ His mental condition is viewed as being very fragile , however , and it is possible that at any given time there could be a disintegration of the present fused personality into the dissociated personalities which have been evidenced previously . ”",38
+q0899,48690,48693,billy,“ very upset ”,2
+q0900,48716,48723,billy,"“ Nobody has talked to me , ”",5
+q0901,48736,48741,billy,“ completely false . ... ”,2
+q0903,48846,48855,billy,"“ It all goes back to the boy , ”",7
+q0911,50363,50370,billy,"“ I ’m not getting out , ”",5
+q0912,50374,50408,billy,"“ Not with tnat TV camera and that reporter there . If you do n’t protect me here in jail , I ’m gon na tell my‘lawyers as soon as I get in . ”",32
+q0918,50498,50506,billy,"“ Its a violation of my rights , ”",6
+q0923,50640,50647,billy,"“ You remember me , son ? ”",4
+q0924,50658,50666,billy,“ You were pretty decent to me . ”,6
+q0927,50697,50704,billy,"“ I do n’t feel famous , ”",6
+q0928,50708,50713,billy,“ I feel hated . ”,3
+q0956,51794,51799,billy,“ Got a tissue ? ”,3
+q0959,51933,51935,billy,“ trance ”,1
+q0960,51946,51949,billy,“ trance . ”,1
+q0963,52351,52357,billy,” Gary held his breath . “,4
+q0964,52365,52369,billy,"” Flowers continued , “",2
+q0965,52405,52517,billy,"” Judge Flowers placed Billy Milligan under the authority of the probate court of Franklin County , struck his gravel three times and adjourned . Judy felt lie crying , but held it back . She squeezed Billy and pulled him toward the holding cell to avoid the crowd . Dorothy Turner came in to congratulate him , as did Stella Karolin and the others , who Judy could see were crying . Only Gary stood apart , leaning against the wall thoughtfully , arms folded . It had been a long battle , with sleepless nights and a marriage ready to break up , but now it was almost over . “",97
+q0966,52523,52527,billy,” he said . “,2
+q0975,52697,52701,billy,"” Billy said , “",2
+q1040,55621,55628,arthur,“ Why did she remain three ? ”,5
+q1041,55633,55709,arthur,"“ It became important to have someone who knew little or nothing about what was happening . Her not knowing was an important protective device . If William had to hide something , she would come on the spot and draw or play hopscotch or cuddle the little Raggedy Ann doll Adalana made for her . She ’s a delightful chilaL I have a particular fondness for her . She ’s British , you know . ”",68
+q1046,55751,55760,arthur,“ Have you always known all the others ? ”,7
+q1049,55775,55845,arthur,"“ By deduction . When I realized I was losing time , I began watching other people closely . I discovered that it was different with them , and I began to brood about it . Then , by asking some questions — both in and outside my head — I discovered the truth . Slowly , over many years , I ’ve established contact with all the others . ”",57
+q1052,55889,55904,arthur,“ There is one important question I ’d like to ask before you go . ”,13
+q1059,56056,56081,billy,"“ I see . Well , hello , Billy . I ’m your doctor . You were sent here and placed under my care . ”",18
+q1060,56094,56109,billy,“ I was coming out of the courtroom . I went into the van ... ”,12
+q1076,56615,56632,billy,"“ I do n’t have the answer , Billy . Why do you think it happened ? ”",14
+q1077,56638,56691,billy,"“ All I know is Arthur and Ragen are n’t with me right now , and when they ’re not with me , I do n’t remember things too good . I missed out a lot on my life because they kept me asleep for a long time . Arthur told me . ”",49
+q1078,56692,56701,billy,“ Does Arthur talk to you a lot ? ”,7
+q1079,56705,56726,billy,“ Ever since Dr. George introduced me to him at Harding Hospital . Now Arthur tells me what to do . ”,18
+q1081,56769,56777,billy,“ Arthur ? He ’s an ISH ? ”,5
+q1082,56778,56800,billy,"“ I think so , Billy . He fits the role : intelligent , aware of the others , highly moral — ”",15
+q1084,56818,56822,billy,“ What rules ? ”,2
+q1085,56823,56837,billy,"“ How to act , what to do , what not to do . ”",10
+q1087,56860,56867,billy,"“ I ’m sure he will , ”",5
+q1088,56871,56913,billy,“ because Arthurs always saying how its important for us to get all together and get well so I can become a useful citizen and a contributing member of society . But I do n’t know where he ’s gone now . ”,40
+q1099,57488,57528,billy,"“ Kathy , as God is my witness , if I ’d known what he did to Billy , I ’d have cut his heart out . I ’d never have taken that knife away from you , Billy . ”",33
+q1100,57532,57536,billy,“ What knife ? ”,2
+q1103,57628,57633,billy,“ How ’s Challa ? ”,3
+q1104,57649,57654,billy,"“ Something ’s wrong , ”",3
+q1105,57658,57664,billy,"“ She ’s all right , ”",4
+q1108,57686,57709,billy,“ She ’s left her husband and she ’s coming back to Ohio to live with Mom until she has the baby . ”,21
+q1114,58014,58018,billy,” Caul asked . “,2
+q1122,58372,58376,allen,“ Why me ? ”,2
+q1123,58380,58404,allen,“ You re the manipulator . Who is better qualified to be on the alert and make sure Billy ’s not being conned ? ”,21
+q1124,58405,58411,allen,"“ Always the front man , ”",4
+q1125,58415,58424,arthur,"“ That s what you ’re best at , ”",7
+q1126,58526,58541,allen,"“ Dr. Caul said you might be interested in the rights to my story , ”",13
+q1146,59100,59104,billy,” Allen said . “,2
+q1150,59183,59187,allen,” Arthur said . “,2
+q1154,59302,59312,ragen,"“ I still do not think it is vise , ”",8
+q1155,59316,59324,arthur,"“ I believe it is very important , ”",6
+q1156,59328,59378,arthur,"“ that this story be told to the world . Other books have been written about multiple personalities , but never a story like Billy ’s . If people can be made to see how these things come about , then we might make a contribution to mental health . ”",44
+q1157,59379,59383,allen,"“ And besides , ”",2
+q1158,59387,59396,allen,“ we ’ll make a lot of money . ”,7
+q1159,59397,59400,ragen,"“ That , ”",1
+q1160,59404,59416,ragen,“ is best and most intelligent argument I have heard today . ”,10
+q1161,59417,59427,allen,"“ I thought money would appeal to your nature , ”",8
+q1162,59431,59441,arthur,"“ It is one of Ragens more interesting contradictions , ”",8
+q1163,59445,59460,arthur,“ He ’s a dedicated communist who loves money so much he steals it . ”,13
+q1164,59461,59467,ragen,"“ But you vill agree , ”",4
+q1165,59471,59491,ragen,“ that I always give vatever is not needed to pay our own bills to the poor and needy . ”,18
+q1166,59492,59495,allen,“ So ? ”,1
+q1167,59499,59509,allen,“ Maybe we can take a charitable tax deduction . ”,8
+q1172,59699,59784,billy,"“ Now , Billy , I think it ’s important for you to establish good relations with the media in Athens . The people have to be shown you ’re not a danger to them . One of these days you ’re going to want to be allowed to go downtown without a supervisor , to buy art supplies or go to a movie or buy a hamburger . These newspapermen are obviously sympathetic . I think we should let them talk to Ragen . ”",76
+q1181,59942,59977,ragen,“ But it ’s necessary to have good relations with the press in Athens . What the people in this town think is going to have an effect on your therapy and your privileges . ”,32
+q1184,60031,60035,ragen,"“ All right , ”",2
+q1186,60063,60069,ragen,"“ I vill answer questions , ”",4
+q1188,60109,60134,ragen,"“ I vould be violent only if someone vould try to hurt Billy or to harm a female or a child in his presence , ”",23
+q1189,60138,60198,ragen,"“ Only in such case I vould intervene . Let me put it this vay . Vould you allow person to hurt your child ? No . You vould protect vife , child or any voman . If someone try hurt Billy , I vould protect . But to attack without provocation is barbaric . I am not barbarian . ”",49
+q1199,60705,60714,billy,“ The twenty - two - caliber killer . ”,5
+q1200,60724,60734,billy,“ You ’ve got to promise me one thing . ”,8
+q1201,60735,60740,billy,“ What ’s that ? ”,3
+q1202,60741,60747,billy,"“ If he did it , ”",4
+q1209,61235,61259,billy,"“ Lets make it a practice to start each session with your name . For the record , who am I talking to ? ”",20
+q1210,61260,61263,billy,“ Billy . ”,1
+q1211,61264,61308,billy,"“ Okay . Now , when you first met me in Dr. Cauls office , he mentioned something about ‘ the spot , ’ and you said you did n’t know me well enough to tell me about it . How about now ? ”",36
+q1212,61315,61337,billy,“ That was n’t me you met that first day . I ’d have been too shy to talk to you . ”,20
+q1213,61338,61345,billy,“ Oh ? Who was it ? ”,4
+q1243,62481,62508,billy,"“ I guess I ’ll keep it . I need a watch now . It ’s not a very good one , but — I’ll see . ”",22
+q1250,62631,62657,billy,“ I guess I will . But I do n’t understand what it means . Who are they ? Why am I thinking about them ? ”,22
+q1252,62733,62836,billy,"“ Before you say anything more , Billy , I think we ought to set some ground rules . I want to be sure that nothing you tell me can ever be used to hurt you . If you ’re ever about to tell me something that you think might be used against you , just say , ‘ This is off the record , ’ and I ’ll stop the tape recorder . There ’ll be nothing in my files to implicate you . If you forget , I ’ll stop you and turn off the recorder . Is that clear ? ”",88
+q1257,62922,62931,billy,“ What do those names mean to you ? ”,7
+q1263,63681,63684,billy,“ Yeah ? ”,1
+q1265,63703,63713,billy,"“ Yeah , sure . Okay , Dr. Caul . ”",5
+q1268,63899,63945,billy,"“ All right , Billy , I need your help to get some information . We know there are some new names of what you 've called ‘ your people ’ that keep coming up . Are there , to your knowledge , any others ? ”",36
+q1270,63995,64015,billy,“ Do the names ‘ Shawn ’ or ‘ Mark ’ or ‘ Robert ’ mean anything to you ? ”,12
+q1273,64150,64158,billy,“ Do you want someone to explain ? ”,6
+q1274,64163,64173,billy,“ Who do you think I should talk to ? ”,8
+q1275,64174,64207,billy,“ I ’m not sure . There ’s been a lot of mix - up time the last few days . I ’m not sure who you could get information out of . ”,28
+q1276,64208,64219,billy,"“ Can you get off the spot yourself , Billy ? ”",8
+q1277,64239,64249,billy,"“ Now , Billy , I did n’t mean — ”",7
+q1281,65100,65121,ragen,"“ But you know , do n’t you , that you are really just a figment of Billy s imagination . ”",18
+q1282,65128,65164,ragen,"“ I have been told . I have accepted that I am figment of Billy ’s imagination , but Billy has not accepted that . Billy has failed at many things . That is vy there are",32
+q1286,65243,65247,ragen,"” Caul said , “",2
+q1292,65820,65826,billy,” Ragen said from the screen .,5
+q1324,67511,67566,billy,"“ Mr. and Mrs. Morrison , I think your baby ’s going to be all right . He has a growth blocking his esophagus . We can get it under control . His condition is stable . You two can go home now , and we ’ll call you if there ’s any change . ”",47
+q1339,70247,70254,billy,“ Gon na be a storm . ”,5
+q1340,70259,70266,billy,“ And look at the bees ! ”,5
+q1342,70310,70315,billy,“ Somebody help us ! ”,3
+q1343,70320,70360,billy,"“ Okay , we did n’t get stung on the way into the field . So the best thing is to go out the way we come in — but we go out running . Let ’s go now ! ”",35
+q1345,70405,70445,billy,"“ Its getting mean - looking . We got stopped , so let ’s call it off for today . We ’ll go back , but we wo n’t say anything . Then we can do it another time . ”",33
+q1346,70497,70503,billy,"“ We can swing across , ”",4
+q1360,72155,72159,billy,“ Show Challa . ”,2
+q1361,72167,72171,billy,“ What bee ? ”,2
+q1362,72172,72184,billy,“ The bee thingie you do . You know . Zzzzzzzz ! ”,8
+q1365,72273,72281,billy,“ It ’s a game I invented . ”,6
+q1372,72507,72513,billy,"“ It ’s not me , ”",4
+q1373,72517,72536,billy,“ You trapped Little Bee . His daddy and his big brother came buzzing around to punish you . ”,16
+q1404,74742,74761,arthur,"“ You coming , Billy ? You know what Daddy Chal will do if you ’re late again . ”",15
+q1416,75357,75361,billy,"“ I dunno , ”",2
+q1422,75509,75514,billy,“ Did I pass ? ”,3
+q1430,81947,81956,allen,"“ Billy , do you take any drugs ? ”",6
+q1431,81962,81975,allen,"“ Right now , you ’re staring . What do you see ? ”",9
+q1433,82032,82045,billy,"“ Tell me about things at home , Billy . The family . ”",9
+q1440,82693,82696,arthur,“ an undesirable ”,2
+q1484,84898,84904,allen,“ What do you mean ? ”,4
+q1485,84910,84921,allen,“ Your husband was supposed to be dead this morning . ”,9
+q1487,84963,84990,allen,“ You must n’t say that . You must n’t think it . Look what it would do to you . What would happen to you ? ”,24
+q1488,84999,85008,allen,“ Look at what ’s happened to you . ”,7
+q1495,85310,85324,billy,"“ I guess it was the guys that put ’em up to it , ”",12
+q1500,85522,85530,arthur,"“ I say , that was close , ”",5
+q1501,85534,85541,ragen,“ Vat ve do vit him ? ”,5
+q1502,85545,85556,ragen,“ Is dangerous to let him valldng around like this . ”,9
+q1503,85557,85579,ragen,"“ He is a danger to all of us . In his depressed state , he might succeed in killing himself . ”",18
+q1504,85580,85585,ragen,“ Vat is solution ? ”,3
+q1505,85586,85591,ragen,“ Keep him asleep . ”,3
+q1506,85592,85595,ragen,“ How ? ”,1
+q1507,85596,85611,ragen,"“ From this moment forward , Billy is not to hold the consciousness again . ”",12
+q1508,85612,85618,ragen,“ Who can control it ? ”,4
+q1509,85619,85698,ragen,"“ You or I. We ’ll share the responsibility . I ’ll spread the word to the others that no one is to allow him to take the consciousness under any circumstances . When things are going along their fairly normal course , in relative safety , I ’ll control things . If we find ourselves in a dangerous environment , you take over . Between us we will determine who may or may not hold the consciousness . ”",70
+q1510,85699,85703,ragen,"“ I agree , ”",2
+q1513,85772,85790,arthur,“ Who vill speak ? Other people laugh ven they hear my accent . And yours too . ”,14
+q1514,85794,85850,arthur,"“ I ’ve thought of that . Allen has , as the Irish say , ‘ kissed the Blarney stone . ’ He can do the talking for us . I think as long as we control things and keep the secret from thtf rest of the world , we should be able to survive . ”",46
+q1517,86008,86012,arthur,"“ All right , ”",2
+q1518,86016,86024,allen,"“ Allen , go back to class . ”",5
+q1520,86072,86080,arthur,“ We must n’t wake him . Billy is,8
+q1522,86106,86109,allen,"“ Timothy , ”",1
+q1523,86345,86352,tommy,"“ Goddamned son of a bitch , ”",5
+q1524,86361,86370,tommy,"“ I ’ll get you , you bastard ! ”",6
+q1525,86386,86394,ragen,"“ Rotten capitalist system is to blame , ”",6
+q1526,86398,86408,arthur,"“ I do n’t see the logic in that , ”",9
+q1527,86412,86440,arthur,“ The man was obviously afraid of being exposed as a homosexual . What does one frightened man ’s dishonesty have to do with the economic system ? ”,25
+q1528,86441,86458,arthur,“ Is result of profit motive . Is contaminate the minds of young people like Tommy . ”,14
+q1529,86459,86473,arthur,"“ I say , I did n’t know you were a bloody communist . ”",12
+q1530,86474,86477,ragen,"“ Someday , ”",1
+q1531,86481,86509,ragen,"“ all capitalist societies vill be destroyed . I know you are capitalist , Arthur , but I vam you . All power belongs to the people . ”",22
+q1532,86510,86517,arthur,"“ Be that as it may , ”",5
+q1533,86525,86544,arthur,"“ the florists shop is gone , and somebody ’s going to have to find another bloody job . ”",16
+q1535,86726,86751,arthur,“ That ’s all you ’ll spend your life doing — manual labor . Bloody slave work that could be done by a zombie . ”,21
+q1538,86915,86922,arthur,"“ Not at all , sir , ”",4
+q1539,86926,86969,arthur,"“ I have always believed that older people , who are wiser and have had much experience , should be listened to . Your knowledge , which can not be written down in books , should be passed on to the young . ”",36
+q1540,86974,86981,arthur,“ You ’re a good boy . ”,5
+q1541,86982,86989,arthur,“ Are you in much pain ? ”,5
+q1542,86990,87012,arthur,“ I do n’t believe in complaining . I ’ve lived a good life . I ’m ready to die now . ”,19
+q1546,87119,87131,allen,“ call the nurses . Tell them Mr. Torvald is deceased . ”,9
+q1547,87144,87147,arthur,"“ That , ”",1
+q1548,87154,87159,arthur,“ is proper procedure . ”,3
+q1549,87276,87284,tommy,“ What do you need me for ? ”,6
+q1550,87288,87332,tommy,"“ Do n’t ask dumb questions . You ’re coming . You wanna eat , you ’re gon na work . I need someone to rake up the leaves before I mow . That ’s about all you ’re good for , anyway . ”",37
+q1551,87365,87379,tommy,“ Now pick up them goddamn boards and get them into the truck . ”,12
+q1557,87978,87988,tommy,“ That tractor’ll never hurt Danny or David again . ”,9
+q1560,88487,88490,tommy,"“ No , ”",1
+q1561,88494,88498,tommy,“ Not me . ”,2
+q1565,88553,88560,tommy,“ Everybody ’s a little neurotic . ”,5
+q1567,88792,88797,tommy,"“ Cut out showers , ”",3
+q1568,88801,88804,allen,"“ Regulations , ”",1
+q1569,88808,88825,tommy,“ They ’ve got to go into the showers even if they do n’t use soap . ”,16
+q1570,88848,88883,allen,"“ You roll up your towel and put it into your left hand . You put your bar of soap into your right . There ’s sixteen showers this way , twelve across and sixteen this",32
+q1602,93284,93287,allen,Shawn .,1
+q1603,93292,93295,allen,David .,1
+q1604,93300,93303,allen,Adalana .,1
+q1605,93308,93316,allen,The Bitch : Portrait of April .,5
+q1606,93321,93324,allen,Christine .,1
+q1607,93329,93335,allen,Christine 's Rag Doll .,4
+q1631,94672,94683,tommy,“ I ’m Tony Vito . What ’s your name ? ”,8
+q1632,94691,94698,tommy,“ They call me Billy Milligan . ”,5
+q1635,94732,94735,tommy,"“ Rape , ”",1
+q1636,94739,94747,tommy,“ but I did n’t do it . ”,7
+q1639,94789,94798,tommy,"“ We ’ll get even with the bastard , ”",7
+q1640,94846,94853,tommy,"“ He hurt me , too , ”",4
+q1641,94857,94927,tommy,"“ I know . He always had it in for you , Billy . But what could I do ? I needed a roof over our heads . Three children of my own , and Challa just like my own daughter too . But now Chalmers gone . You be a good boy and do what they tell you , and you ’ll be able to come home soon . ”",59
+q1644,95039,95045,allen,"“ I like to paint , ”",4
+q1645,95068,95077,allen,“ Want me to paint you a picture ? ”,7
+q1646,95089,95099,allen,“ What would you like me to paint you ? ”,8
+q1651,95186,95192,allen,"“ Sure would like that , ”",4
+q1652,95196,95203,allen,“ I just love to paint . ”,5
+q1657,95572,95577,tommy,"“ That ’s nice , ”",3
+q1659,95602,95632,tommy,"“ I ’m a zone - four trusty , you prick . I can take your merits away . You ’ll get bumped out of going to zone three . ”",24
+q1660,95633,95636,tommy,"“ Look , ”",1
+q1661,95640,95666,tommy,“ I do n’t give a damn if you ’re in the twilight zone . I do n’t have to wash your goddamn personal clothes . ”,25
+q1662,95667,95670,tommy,“ Hey ! ”,1
+q1663,95691,95695,tommy,"“ Stuff it , ”",2
+q1664,95699,95705,tommy,"“ Hey , cool it ! ”",3
+q1666,95785,95791,tommy,"“ I ’ll do something , ”",4
+q1668,95802,95806,tommy,"“ Never mind , ”",2
+q1669,95810,95818,tommy,“ I ’ll come up with something . ”,6
+q1670,95887,95895,allen,"“ Do n’t do it , Tommy , ”",6
+q1671,95899,95924,allen,"“ Shit , I ’m not letting that big bastard get away with taking my merits , bumping me outta going to zone three . ”",21
+q1672,95925,95934,allen,“ You ’re going off half - cocked . ”,6
+q1673,95935,95951,allen,“ I ’ll half - cock that son of a bitch with a busted head . ”,13
+q1674,95952,95960,allen,"“ Hey , Tommy , cool it . ”",4
+q1675,95961,95970,tommy,“ Do n’t say those words to me ! ”,8
+q1676,95974,95993,tommy,“ Sorry . But you ’re going about this all the wrong way . Let me handle it . ”,15
+q1677,95994,95997,tommy,"“ Shit , ”",1
+q1678,96010,96019,tommy,“ You ca n’t handle your own ass . ”,8
+q1679,96020,96029,allen,"“ You always did have a fresh mouth , ”",7
+q1680,96033,96037,tommy,“ Beat it . ”,2
+q1681,96058,96071,allen,"“ Now , this is how we ’re going to do it , ”",10
+q1684,96098,96101,allen,"“ No , ”",1
+q1686,96180,96188,allen,"“ Get me a paper and pencil , ”",6
+q1687,96192,96202,allen,“ and let ’s get this worked out properly . ”,8
+q1688,96225,96229,allen,"“ Mr. Jones , ”",2
+q1689,96233,96255,allen,"“ you ’ve told us that when we come in here , we can air our feelings without getting into trouble . ”",19
+q1690,96256,96261,allen,“ That ’s right . ”,3
+q1691,96262,96305,allen,"“ Well , we ’ve got a complaint about this system of having our peers punish us by removing our merits . If you ’ll just look at this chart I ’ve drawn up , you ’ll see how unfair it is . ”",38
+q1704,97201,97210,tommy,“ I ’m not going back to Zanesville . ”,7
+q1712,97293,97329,tommy,“ It ’s not right to be causing your ma so much worry . You got just a little time to serve . You stick it out or you ’ll have to go over me . ”,32
+q1718,97621,97627,tommy,“ You really mean it ? ”,4
+q1721,97868,97871,allen,"“ Sure , ”",1
+q1722,97875,97879,allen,“ Love fishing . ”,2
+q1723,97908,97921,tommy,"“ Fishing ? Shit , I do n’t want to go fishing . ”",10
+q1724,97959,97971,tommy,“ Christ ! He never even asked me to go fishing . ”,9
+q1733,98396,98403,arthur,“ How you vill prevent it ? ”,5
+q1734,98407,98499,arthur,"“ I can usually prevent someone from taking the spot . And I have observed your ability to bump someone off immediately after the vulnerable moment of switching . Between us , we ought to control the consciousness . I have decided that certain undesirable individuals should be permanently banished from the spot . The rest of us will be required to live by a code of conduct . We are like a family . We must be strict . A single infraction will result in someone being classified as undesirable . ”",82
+q1737,98827,98838,ragen,“ Who are these — vat you call — undesirables ? ”,7
+q1738,98839,98857,ragen,"“ Philip and Kevin — both unmistakably antisocial , criminal types — are banished from the spot . ”",13
+q1739,98858,98868,ragen,“ Vat about Tommy ? He is antisocial sometimes . ”,7
+q1740,98869,98872,arthur,"“ Yes , ”",1
+q1741,98876,98952,arthur,"“ but Tommy ’s belligerency is needed . Some of the younger ones are so obedient that they would harm themselves if a stranger told them to . As long as he does not violate other rules or use his escape talents and lock - picking abilities for criminal purposes , Tommy may take the spot . But I will rattle his cage from time to time to let him know we ’re watching him . ”",69
+q1742,98953,98958,ragen,“ Vat about me ? ”,3
+q1743,98962,98973,ragen,“ I am criminal . I am violent and antisocial . ”,8
+q1744,98974,98987,arthur,"“ There must be no breaking of the law , no crimes . ”",10
+q1745,98991,99003,arthur,"“ even so - called victimless crimes , for any reason . ”",8
+q1746,99004,99009,ragen,"“ You must realize , ”",3
+q1747,99013,99039,ragen,"“ is always possible for me to be in situation vere crime could be necessary for defense , for survival . Necessity knows no laws . ”",22
+q1749,99123,99131,ragen,"“ Then I accept idea of rules , ”",6
+q1750,99136,99174,ragen,"“ But system vill not always vork . During mix - up periods , people steal time . Then ve do not even know — not you , not me , not Allen — vat is happening . ”",28
+q1751,99175,99178,arthur,"“ True , ”",1
+q1752,99182,99216,arthur,“ but we have to do the best we can with what we have . Part of the challenge will be to keep the family stable and prevent those mix - up times . ”,30
+q1753,99217,99266,ragen,"“ Is difficult . You vill have to communicate this to the others . I do not yet know all of the — how you say?—the family . They come , they go . I am not sure sometimes if one is outside people or one of ours . ”",42
+q1754,99268,99347,ragen,“ That ’s natural . It is as it was in the hospital or even in the youth camp . One learns the names of some of the people who live around you and becomes aware of the existence of others . But quite often even outside people do n’t communicate with each other although they ’re living in close proximity . I will communicate with each of our people and tell them what they need to know . ”,74
+q1755,99351,99371,arthur,"“ I am strong , but vit all the things you have learned , you have gained much power . ”",16
+q1756,99375,99388,arthur,“ And that is why I can still beat you at chess . ”,11
+q1760,100250,100254,arthur,"“ Destroy it , ”",2
+q1761,100270,100290,tommy,"“ For this terrible crime of selling other people ’s art , Samuel is henceforth an undesirable . He is hereby",18
+q1784,101238,101245,allen,"“ Your boyfriend is calling you , ”",5
+q1789,101319,101330,allen,“ Maybe we ’ll run into each other again sometime . ”,9
+q1795,101812,101819,arthur,"“ That is not the reason , ”",5
+q1796,101823,101881,ragen,"“ Martin is a worthless braggart . Ever since Zanesville , all he has thought about is wearing flashy clothes and driving big cars . He puts on airs . He thinks nothing of improving himself or being creative . He ’s a fraud and a phony , and worst of all , he is a snob . ”",49
+q1797,101885,101898,ragen,“ I did not know being snob is reason for being undesirable . ”,11
+q1798,101899,101904,arthur,"“ My dear chap , ”",3
+q1799,101916,101941,arthur,“ no one has the right to be a snob unless he is very intelligent . I have that right ; Martin does n’t . ”,22
+q1804,102246,102251,tommy,"“ That ’s crazy , ”",3
+q1805,102259,102266,tommy,“ The tailpipe came down and — ”,5
+q1808,102313,102323,tommy,“ Do n’t you ever call me a liar ! ”,9
+q1820,103150,103169,ragen,“ We have a telescope . You could adapt it and make cross hairs to do the job . ”,16
+q1822,103403,103409,arthur,"“ Do n’t do it , ”",5
+q1823,103414,103419,ragen,"“ He must die , ”",3
+q1824,103423,103437,arthur,“ This does not come under the heading of being necessary for survival . ”,12
+q1825,103438,103460,arthur,“ It comes under protect vomans and children . He has hurt children . He must die to pay for it . ”,18
+q1826,103575,103587,arthur,"“ April is insane , a menace to all of us . ”",9
+q1850,105389,105404,tommy,“ I think you care more about your painting than you do about me . ”,13
+q1857,106217,106220,ragen,"“ You , ”",1
+q1858,106228,106243,ragen,“ Take gun from under jacket vit two fingers and put it on ground . ”,13
+q1872,106525,106530,ragen,"“ Is good veapon , ”",3
+q1873,106540,106551,ragen,"“ I prefer nine - millimeter , but this vill do .",8
+q1876,106629,106633,billy,"” Ragen said , “",2
+q1900,107860,107863,ragen,“ No ! ”,1
+q1901,107867,107879,ragen,“ How do I know you ’re not from the FBI ? ”,10
+q1902,107892,107906,ragen,"“ Old man , I vant know vere you send these bumper stickers . ”",11
+q1903,107907,107910,ragen,“ Why ? ”,1
+q1906,107968,107978,ragen,"“ I vant to see record to be sure , ”",8
+q1908,108005,108009,ragen,"“ I know , ”",2
+q1913,108095,108113,ragen,"“ If you vant call them before I get there , use pay telephone two blocks away . ”",15
+q1918,108329,108340,ragen,"“ Come in , young man . Lets talk awhile . ”",7
+q1922,108403,108413,ragen,"“ I vould like to go to Cuba someday , ”",8
+q1924,108473,108477,ragen,“ Is here ? ”,2
+q1925,108481,108496,ragen,“ No . Its near Westerville . You can follow me in your car . ”,11
+q1927,108791,108794,arthur,“ Balderdash . ”,1
+q1956,111926,111932,arthur,"“ I am always fair , ”",4
+q1958,111976,111989,arthur,"“ Marlene is suppressing the talents and skills of all of us , ”",11
+q1959,111993,112013,arthur,"“ She makes accusations , takes up time with foolish quarrels and interferes with the expansion of our minds . ”",17
+q1961,112031,112038,arthur,“ She ’s a caring person . ”,5
+q1962,112039,112045,arthur,“ For God ’s sake ! ”,4
+q1963,112049,112105,arthur,"“ Tommy and Allen still work in a bloody factory . I had expected them to be there a few months at the most , using that as a base from which to find a decent strategic or technical job that would utilize and expand their skills . No one is expanding their minds anymore . ”",51
+q1964,112106,112175,arthur,"“ What ’s more important — expanding your mind or showing your feelings ? Maybe that ’s the wrong question , because you do n’t have feelings . Oh , maybe it ’s possible to become a very productive and outstanding person by suppressing your emotions and living only with logic , but you ’ll be so lonely you ’re not going to be worth anything to anybody . ”",62
+q1965,112176,112180,arthur,"“ Marlene goes , ”",2
+q1967,112483,112486,allen,“ Stromboli hero ”,2
+q1974,113859,113862,arthur,"“ Barbarian , ”",1
+q1975,113867,113875,arthur,“ Killing animals is against the rules . ”,6
+q1976,113876,113883,ragen,“ Vy he take my gun ? ”,5
+q1977,113887,113893,arthur,"“ You left it unsecured , ”",4
+q1978,113897,113905,arthur,“ That was against the rules too . ”,6
+q1979,113906,113940,arthur,"“ Not true . Ve have agreed one veapon should alvays be available , out of children ’s reach , in case of intruder . Valter did not have right to take it . ”",28
+q1980,113944,113998,arthur,"“ I really liked the chap . Energetic , reliant young man . Good sense of direction . Always reading about Australia , and after all , it is part of the British Empire . He once suggested I investigate the evolution of the kangaroo . Now I ’m afraid he s undesirable . ”",44
+q1981,113999,114007,ragen,"“ Is severe penalty for one crow , ”",6
+q1982,114018,114032,arthur,“ The time may come when you have to kill a human being in self-,14
+q1994,114765,114770,ragen,"“ You vill live , ”",3
+q1995,114775,114785,ragen,“ I am very careful vat bones I break . ”,8
+q1998,115004,115011,arthur,"“ Ragen had to protect Danny , ”",5
+q1999,115015,115019,arthur,“ What happened ? ”,2
+q2000,115027,115079,arthur,“ Its very important for the young ones to know that roadside - rest areas are dangerous places at night . Its a well - known fact that homosexuals frequent these places after dark . Ragen had to get Danny out of a dangerous situation that Allen let him get into . ”,46
+q2001,115080,115132,arthur,"“ Well , Jesus , it was n’t my fault . I did n’t ask to leave the spot , and I did n’t make Danny come . Who the hell knows who ’s coming and who ’s going and what all they ’re doing during a mix - up time ? ”",47
+q2003,115144,115155,arthur,“ I ’d like to have taken on dem fags . ”,9
+q2004,115156,115164,allen,"“ You ’d have gotten yourself killed , ”",6
+q2005,115168,115178,arthur,"“ Or else you ’d have done something stupid , ”",8
+q2006,115182,115199,arthur,“ like killing one of them . And then we ’d face a bloody murder charge . ”,14
+q2007,115200,115203,arthur,“ Ahhh ... ”,1
+q2008,115204,115215,arthur,"“ Besides , you are not allowed on the spot , ”",8
+q2009,115220,115233,arthur,"“ I know , but I’da still of liked tuh be dere . ”",11
+q2077,117204,117231,billy,"” When he got off the phone , he leaned back and took a deep breath . He looked at his mother and Del and Dathy . “",23
+q2078,117237,117248,billy,"” he said , and picked up the phone again . “",8
+q2079,117255,117258,billy,” Kathy asked .,2
+q2084,117411,117417,tommy,"“ My girl ’s working , ”",4
+q2085,117421,117429,tommy,“ Marlenes paying for all this stuff ? ”,6
+q2121,118226,118258,billy,"” Jim told Kathy to wait for him in the car in case it came to blows . When Jim confronted him again , Kevin began to walk into the kitchen . “",28
+q2131,118453,118460,billy,” Kevin grabbed his leather coat . “,5
+q2152,119380,119387,tommy,"“ I do n’t really know , ”",6
+q2153,119391,119412,tommy,“ and to tell you the truths I do n’t give a damn . I just know I love you . ”,19
+q2156,119634,119645,allen,"“ I do n’t know what you ’re talking about , ”",10
+q2162,119974,119985,tommy,“ Narcotics delivery . The pharmacist’ll be working late tonight . ”,9
+q2164,120426,120433,tommy,"“ What , painted the car ? ”",4
+q2165,120438,120447,tommy,“ You did the Gray Drug Store robbery . ”,7
+q2170,120582,120590,arthur,"“ That ’s all right , Allen , ”",5
+q2177,120690,120699,arthur,"“ I really do feel we need Ragen , ”",7
+q2178,120703,120709,arthur,“ Can you find him ? ”,4
+q2180,120727,120741,arthur,“ Let me try . Just keep your attention focused on your driving . ”,11
+q2182,120834,120840,ragen,"“ Is not my problem , ”",4
+q2183,120844,120852,ragen,“ I did not commit these crimes . ”,6
+q2185,120904,120908,ragen,"“ All right , ”",2
+q2186,120912,120918,ragen,“ You know my veakness . ”,4
+q2187,120919,120932,arthur,“ We ’ve got to figure out exactly what s going on . ”,11
+q2189,121134,121160,arthur,"“ Now , both of you , think : Is there anything to which they can connect us , anything they can arrest us for ? ”",20
+q2190,121264,121274,tommy,"“ I want you to have this , Marveen , ”",7
+q2191,121287,121306,tommy,"“ And if anything happens to me , I want you to know I ’ll always love you . ”",16
+q2196,121802,121811,allen,“ What about the roadside - rest assaults ? ”,6
+q2197,121815,121827,allen,“ Ragen did it . But that was self - defense . ”,8
+q2198,121828,121843,allen,“ They say there were others . Just out - and - out robberies . ”,10
+q2199,121844,121848,ragen,"“ Not true , ”",2
+q2200,121852,121864,ragen,“ I not rob other victims at roadside - rest areas . ”,9
+q2201,121865,121871,allen,"“ Well , someone did , ”",3
+q2202,121875,121881,ragen,“ Can they prove it ? ”,4
+q2203,121885,121893,allen,“ How the hell do I know ? ”,6
+q2204,121897,121904,allen,“ I did n’t see it . ”,6
+q2205,121905,121910,ragen,“ Vat ve do ? ”,3
+q2206,121914,121921,arthur,"“ It ’s a bloody mess , ”",5
+q2207,121925,121951,arthur,“ Can we trust this attorney ? He did n’t keep us from being sent to Zanesville by the Ohio Youth Commission two years ago . ”,24
+q2208,121952,121963,allen,"“ This time he says we can plea - bargain , ”",8
+q2209,121967,122004,allen,"“ The way I understand it , if I plead guilty to the Gray drug robbery , they ’ll give me shock probation and we probably wo n’t have to do any time in the slammer . ”",34
+q2210,122005,122014,arthur,“ Vat is this ‘ shock ’ probation ? ”,5
+q2211,122015,122057,arthur,"“ That ’s when they lock you up without letting you know how long you ’re gon na be there , and then they shock you by letting you out unexpectedly so you ’ll be grateful and stay out of trouble . ”",39
+q2212,122058,122067,arthur,"“ Well , if that ’s the case , ”",6
+q2213,122071,122089,arthur,“ let ’s follow the barrister ’s advice . That ’s what we ’re paying him for . ”,15
+q2214,122090,122094,allen,"“ All right , ”",2
+q2215,122098,122115,allen,“ So that ’s it . We plead guilty in exchange for getting off on probation . ”,14
+q2223,122730,122739,ragen,"“ Blow it out your asshole , shrink ! ”",6
+q2229,122916,122929,ragen,"“ Hell , I saw her first , she ’s my punk . ”",9
+q2230,122956,122963,arthur,"“ You ’re in charge here , ”",5
+q2231,122967,123024,ragen,“ but I ’d like to point out that a great deal of that teasing and joking is merely prisoners ’ letting off steam in a pressure - cooker situation . Anything to get a bit of laughter . You would do well to discriminate between the prison comedians and those who might really be dangerous . ”,51
+q2232,123028,123036,ragen,“ Is exactly vat I am thinking . ”,6
+q2233,123037,123043,ragen,“ I have another suggestion . ”,4
+q2234,123064,123119,ragen,"“ I noticed that those inmates wearing green hospital uniforms are the only ones — except for the guards — allowed to walk in the center of the corridors . When the time comes to apply for a work detail , it might be advisable to have Allen request assignment to the prison hospital . ”",49
+q2235,123120,123125,ragen,“ For vat reason ? ”,3
+q2236,123126,123179,ragen,"“ Working as a medic could provide a margin of safety — especially for the children . You see , in a prison community a medical attendant is respected , since every inmate knows that someday he might need emergency treatment . I would do the work , using Allen to communicate . ”",45
+q2238,123239,123266,allen,"“ When I was in the Navy , there was a pharmacists ’ school at Great Lakes Naval Base . I worked in the hospital there . ”",22
+q2240,123430,123442,allen,"“ All my life I ’ve wanted to be a doctor , ”",10
+q2241,123446,123473,allen,"“ I thought with a big prison population like this , you might be able to use someone who could do blood counts and urine tests . ”",24
+q2242,123474,123480,allen,“ Ever do that before ? ”,4
+q2244,123594,123600,allen,"“ Those paintings are fascinating , ”",4
+q2256,124205,124210,ragen,"“ Write to her , ”",3
+q2257,124214,124232,ragen,“ to bring oranges . But first to use hypodermic and inject vodka . Is very good . ”,14
+q2258,124233,124235,ragen,“ Lee ”,1
+q2276,125057,125065,arthur,“ Lee must be taught a lesson . ”,6
+q2277,125066,125075,ragen,"“ I can not let him be cut , ”",7
+q2278,125079,125088,arthur,"“ If he ’s not taught proper restraint , ”",7
+q2279,125092,125104,arthur,“ he might 1 be a greater danger in the future . ”,9
+q2281,125200,125204,ragen,“ Is finish ! ”,2
+q2282,125237,125241,ragen,"Is over , ” 125245 125256 125257 125258 The man -1 If you do not stop , I destroy you ! """,12
+q2284,125323,125331,ragen,“ Is necessary to clean this up . ”,6
+q2285,125332,125345,ragen,"“ Yeah , man , that s cool , that ’s cool ... ”",8
+q2287,125382,125385,arthur,"“ That , ”",1
+q2288,125389,125399,arthur,“ was a barbaric way of handling the situation . ”,8
+q2289,125400,125407,ragen,“ Vat you vould have done ? ”,5
+q2290,125414,125427,arthur,"“ If I had your physical capabilities , probably the same thing . ”",10
+q2291,125431,125436,arthur,“ What about Lee ? ”,3
+q2292,125440,125446,arthur,“ It is your decision . ”,4
+q2293,125447,125452,arthur,“ He is undesirable . ”,3
+q2299,125779,125783,arthur,"“ A package , ”",2
+q2300,125787,125801,arthur,"“ From the way they acted , I imagine it would be drugs . ”",11
+q2301,125833,125838,allen,“ Is it smack ? ”,3
+q2302,125839,125851,arthur,"“ I ’ll have to run some tests to be sure , ”",10
+q2303,125861,125869,arthur,“ There ’s half a kilo here . ”,6
+q2304,125876,125886,arthur,“ What are you gon na do with it ? ”,8
+q2305,125901,125910,allen,"“ Someone ’s gon na be awful sore , ”",7
+q2309,126767,126769,billy,“ Bobby ”,1
+q2319,127580,127582,allen,“ kites ”,1
+q2324,127854,127863,tommy,“ None of the prisoners do oil painting . ”,7
+q2325,127867,127874,tommy,“ That ’s what I do . ”,5
+q2326,127875,127898,tommy,"“ All right , Milligan . Come with me . I think I know where we can get some stuff for you . ”",18
+q2327,127966,127983,tommy,"“ Milligan , I ’ve never seen someone paint so fast . And it ’s good . ”",13
+q2328,127987,128005,tommy,“ I had to learn to paint fast if I wanted to be able to finish anything . ”,16
+q2330,128214,128224,tommy,"“ I wish I could paint in my cell , ”",8
+q2332,128279,128284,tommy,"“ Ai n’t mine , ”",4
+q2334,128466,128489,allen,"“ Mr. Moreno , if you put someone else in with me , I wo n’t be able to paint my pictures . ”",20
+q2335,128490,128503,allen,"“ Well , you ’ll have to do it elsewhere , then . ”",9
+q2336,128504,128512,allen,“ Can I explain something to you ? ”,6
+q2337,128513,128527,allen,“ Come back later in the day and we ’ll talk about it . ”,12
+q2355,129286,129294,arthur,"“ I do not speak that way , ”",6
+q2356,129298,129307,arthur,“ I do not have a cockney accent . ”,7
+q2357,129308,129318,allen,"“ He s going to get us into trouble , ”",8
+q2359,129385,129393,arthur,"“ Allen warned us something would happen , ”",6
+q2360,129399,129456,arthur,"“ Steve is useless . He has no ambition , no talent . All he does is laugh at people , and while observers may laugh at his antics , the individual who is mocked becomes our enemy . You ’re in domination , but I put it to you that we hardly need more enemies . ”",48
+q2372,129922,129928,allen,” Arthur pursed his lips . “,4
+q2376,129997,130001,allen,"“ Oh yeah , ”",2
+q2377,130041,130056,allen,"“ They took that away from me when they moved me out of isolation , ”",13
+q2378,130060,130068,allen,“ and they never gave it back . ”,6
+q2379,130069,130084,allen,“ I do n’t know about that . You got to pay for it . ”,13
+q2380,130085,130095,allen,"“ Well , I can play that game too ! ”",7
+q2386,130196,130203,allen,"“ I can camp right here , ”",5
+q2388,130263,130271,arthur,“ Did you have to do that ? ”,6
+q2390,130332,130336,allen,"“ Come on , ”",2
+q2391,130342,130346,allen,“ Lets go . ”,2
+q2404,130930,130933,tommy,“ Work ? ”,1
+q2405,130934,130951,tommy,"“ Yeah . I took the morning off , but I ’ve got to go back . ”",13
+q2406,131012,131057,allen,"“ I always knew she was no good for him anyway . If she really gave a damn about Tommy , she ’d have taken the rest of the day off . I say we do n’t have anything more to do with her . ”",41
+q2407,131058,131061,arthur,"“ That , ”",1
+q2408,131065,131074,arthur,“ has been my position from the beginning . ”,7
+q2444,132419,132426,billy,“ Lets go for a drive . ”,5
+q2451,132486,132493,billy,"“ Lets find a playground somewhere , ”",5
+q2452,132497,132506,billy,“ I feel like swinging on a swing . ”,7
+q2453,132643,132648,billy,"“ Real nice guys , ”",3
+q2477,133359,133367,billy,“ Some guy I know told me . ”,6
+q2478,133374,133376,billy,“ they ”,1
+q2479,133383,133386,billy,“ them . ”,1
+q2481,133543,133554,billy,“ But this time let’d do it right - handed . ”,9
+q2490,134284,134288,billy,“ Rode up ! ”,2
+q2496,134609,134617,billy,“ Where are you getting the energy ? ”,6
+q2498,134704,134711,billy,“ What are you talking about ? ”,5
+q2499,134720,134730,billy,“ You did n’t have to push me in . ”,9
+q2500,134780,134791,billy,“ You know what I ’d like to do someday ? ”,9
+q2501,134806,134854,billy,"“ I ’d like to stretch a canvas across the road between those two elm trees , high up so cars could pass under it . I ’d paint it so it looked like the mountain with shrubs and trees and a tunnel right in the middle . ”",44
+q2502,134855,134864,billy,"“ Billy , you got some strange ideas . ”",6
+q2503,134865,134869,billy,"“ I know , ”",2
+q2504,134873,134882,billy,“ but I ’d like to do it . ”,7
+q2508,135154,135159,billy,“ I do n’t . ”,4
+q2509,135160,135168,billy,“ Where ’d you get the speed ? ”,6
+q2510,135172,135177,billy,“ Those were aspirins . ”,3
+q2513,135199,135211,billy,"“ I once sold a whole suitcase full of phony pills , ”",10
+q2517,135316,135364,billy,"“ Speed you up . Make you see hallucinations . But the beautiful thing is if you get caught pushing these fake ones , there are no drugs involved . And what s the poor sucker who buys them going to do ? Go to the cops ? ”",41
+q2522,135565,135571,billy,“ What ’ll you do ? ”,4
+q2524,135586,135602,billy,“ and sell the trailer . Maybe you can come and live with us there . ”,13
+q2525,135608,135616,billy,“ You do n’t need me around . ”,7
+q2528,135638,135655,billy,"“ We ’ll see . In the meantime , I ’ve go to move back home . ”",13
+q2530,135803,135811,tommy,"“ I think that ’s my business , ”",6
+q2532,135974,135979,allen,"“ It ’s okay , ”",3
+q2533,135986,135996,allen,“ It ’s time we got out of Lancaster . ”,8
+q2534,136130,136138,arthur,"“ Perhaps he knows of an opening , ”",6
+q2535,136142,136159,arthur,“ Call him . Tell him you ’re in town and would like to drop by . ”,14
+q2540,136617,136620,billy,year—“15 - 77 ”,1
+q2541,136622,136625,billy,“ 18 - 77”—but,1
+q2546,137153,137157,ragen,“ Now drive . ”,2
+q2548,137209,137234,arthur,"“ You ca n’t go around the city of Columbus playing Robin Hood , stealing from the rich to give to the poor children . ”",23
+q2549,137235,137240,ragen,“ It gives pleasure . ”,3
+q2550,137241,137257,ragen,“ But you know very well that carrying that gun violates the conditions of parole . ”,14
+q2551,137261,137271,ragen,“ Is not much better out here than prison . ”,8
+q2552,137272,137286,arthur,“ That ’s a stupid thing to say . Here we have freedom . ”,11
+q2553,137287,137295,arthur,“ But vat you do vit freedom ? ”,6
+q2554,137427,137439,ragen,“ Vy does child not have leg braces ? Or veelchair ? ”,9
+q2566,138054,138168,ragen,"” he said . She hugged him . The old lady brought out coffee and the best pie he had ever tasted . Ragen ate the whole thing . In the evening , Ragen sat up in bed and listened to unfamiliar voices — one with a Brooklyn accent , the other just plain foulmouthed . Ragen heard something about splitting the money from a bank robbery . He slipped out of bed , got his gun and opened every door , every closet in the place . He put his ear to the walls , but the arguing was coming from right here in the apartment . He spun around and said , “",98
+q2580,138324,138343,ragen,“ I see a yella lamp . A red chair near the door . A TV sets on . ”,15
+q2581,138344,138354,ragen,“ Vat kind is TV ? Vat is show ? ”,7
+q2582,138355,138371,ragen,“ White cabinet . Big color RCA set . All in the Family ’s on . ”,12
+q2586,138423,138435,ragen,"“ I been here all the time , always have been . ”",9
+q2590,138510,138522,arthur,"“ I ’ll give you the logical side of it first , ”",10
+q2591,138526,138634,arthur,"“ As the .keeper of hate , you know what a destructive force you possess . Though hate can conquer much through violence , it is unmanageable . Now , if one wants to keep the physical power of hate but remove its evil side , one will still have hatred * with some bad traits . Our mind wanted to control your violence , to keep the anger selective and manageable . Getting rid of your evil , so that you could be strong without being angry , led to shaving off some of your evil , and thus to the creation of Philip and Kevin . ”",93
+q2593,138644,138772,arthur,"“ They are criminals . As long as they have your guns , they would not hesitate to put fear into people to achieve their aims . But only with weapons . Their sense of power derives from weapons . This , they feel , brings them to your level . They ’re very vengeful people and certainly commit crimes against property . I declared them undesirable after Zanesville because they committed unnecessary crimes . But you know what happens during the mix - up times . . . Ragen , though you have shown goodness , you still have an evil aspect to your nature . There is no way to completely cleanse hate . It is the price we pay for maintaining strength and aggressiveness . ”",108
+q2594,138773,138782,ragen,"“ Vould not be mix - up times , ”",6
+q2595,138786,138798,ragen,“ if you controlled spot properly . Vas better in prison . ”,9
+q2596,138799,138868,arthur,"“ There were mix - up times in prison , even when you were dominant , thought you were often not aware of them until afterward . Philip and Kevin and some of the other undesirables stole time in prison . Its most important now that they not get in touch with their old criminal friends from Columbus or Lancaster . They would violate the terms of parole . ”",61
+q2597,138869,138873,arthur,“ I agree . ”,2
+q2598,138874,138902,arthur,"“ Weil have to make new friends , begin a new life . Working here at Channingway is a splendid opportunity . We must fit into society . ”",23
+q2599,138907,138920,arthur,"“ To begin with , we should really fix up the flat . ”",10
+q2600,139143,139145,allen,“ completed ”,1
+q2601,139154,139159,allen,"“ dead - locked , ”",2
+q2606,139360,139370,allen,"“ It ’ll be a simple thing to make , ”",8
+q2607,139375,139395,allen,“ Then you ’ll have a car telephone you can use without the phone company even knowing about it . ”,18
+q2610,139418,139425,allen,“ You can really do it ? ”,5
+q2615,139766,139775,billy,"“ You could use a new water heater , ”",7
+q2616,139780,139788,billy,“ I could get one for you . ”,6
+q2653,140973,140991,billy,“ There are some things you ought to know about that are going on in your company . ”,16
+q2664,141370,141382,billy,“ I never actually said I was working for the investors . ”,10
+q2667,141412,141415,billy,“ Oh ? ”,1
+q2668,141425,141432,billy,“ What makes you think that ? ”,5
+q2671,141477,141524,billy,"“ I certainly intend to look into your accusations , Bill , and I ’m glad you brought this to my attention first . I can assure you , if there are unv dishonest employees working for Kelly and Lemmon , they ’ll be dealt with . ”",40
+q2672,141544,141575,billy,"“ I should point out that this conversation is being recorded . This is the receiver and there is another party , away from this location , taping all this . ”",26
+q2674,141597,141606,billy,“ Because I ’m taping it all too . ”,7
+q2675,141610,141643,billy,"“ All right , John . You ’ve got three days , starting Monday , to clear up the situation and fire the guilty parties . Otherwise I make the information public . ”",26
+q2679,141943,141953,billy,“ What does this have to do with you ? ”,8
+q2680,141957,141975,billy,“ The girls know I ’m a police officer . They asked me to look into it . ”,15
+q2682,141984,142003,allen,"“ No , Bill . They ai n’t scared . They just do n’t want to be hassled . ”",16
+q2683,142234,142244,allen,"“ I ca n’t handle this anymore , Arthur , ”",8
+q2684,142249,142256,allen,“ It ’s just too much . ”,5
+q2830,148875,148878,allen,"“ Yeah , ”",1
+q2831,148882,148902,allen,“ I saw some money laying there . I did n’t know I was n’t supposed to spend it . ”,19
+q2832,148903,148910,tommy,"“ I bought some art supplies , ”",5
+q2833,148914,148919,tommy,“ We needed stuff . ”,3
+q2834,148920,148923,ragen,“ Fools ! ”,1
+q2835,148927,148944,ragen,“ I stole it only to pay bills . To buy food . For car payment . ”,13
+q2836,148945,148952,allen,"“ Well , where ’s Arthur ? ”",4
+q2837,148956,148963,allen,“ He should have told us . ”,5
+q2838,148964,148995,ragen,“ I can not find Arthur . He is off somevere vit scientific studies instead of controlling spot . I am one who has to get money to pay bills . ”,27
+q2839,148996,149005,tommy,“ What are you gon na do now ? ”,7
+q2840,149009,149026,tommy,“ I do it once more . Is last time . No one must touch money . ”,13
+q2841,149027,149030,allen,"“ God , ”",1
+q2842,149034,149043,allen,“ I hate these mix - up times . ”,6
+q2881,150801,150805,tommy,“ You hungry ? ”,2
+q2890,151112,151121,ragen,“ No one is to touch money . I have,8
+q2898,151285,151295,arthur,"“ You were not supposed to take the spot , ”",8
+q2899,151299,151340,tommy,"“ Well , shit , I did n’t want to . I just found myself sitting with this broad in the goddamned car without knowing why . And I took off as soon as I realized what was goin’ down . ”",36
+q2900,151362,151380,arthur,“ but that was just for about twenty minutes . The money was in my pocket already . ”,15
+q2901,151384,151420,arthur,“ Everybody stay home for a few days . We ’ve got to figure out what ’s going on . Nobody ’s to leave until we find out who ’s been stealing time from Ragen . ”,32
+q2902,151421,151424,tommy,"“ Well , ”",1
+q2903,151428,151461,arthur,“ tomorrow ’s Dorothy and Dels fourth anniversary . Kathy called and reminded me . I promised I ’d meet her in Lancaster and she ’d help me pick out a present . ”,29
+q2904,151465,151504,arthur,"“ All right , call her and tell her you ’ll meet her , but do n’t take too much money with you . Just what you ’ll need . And get back here as soon as possible . ”",34
+q2905,151705,151731,arthur,"“ If there ’s ever any trouble or somebody ’s doing something bad and you ca n’t reach anyone for help , call the bobbies . ”",24
+q2906,151734,151736,arthur,“ bobbies ”,1
+q2915,153405,153415,billy,"“ We ’ve got to plan ahead , Billy , ”",7
+q2918,153447,153517,billy,"“ Let ’s think of things that might happen and how you might respond . Suppose you were walking down Court Street and a female saw you , recognized you and just walked up to you and slapped the hell out of you right across your face without any warning . Do you understand that ’s a possibility ? People know who you are . What would you do ? ”",63
+q2919,153526,153537,billy,“ I would just step aside and walk around her . ”,9
+q2920,153538,153578,billy,"“ All right . Suppose a man walked up to you and called you a dirty name , called you a rapist , and then punched you , knocked you down on the street ? What would you do ? ”",33
+q2921,153579,153583,billy,"“ Dr. Caul , ”",2
+q2922,153587,153617,billy,“ I would just lie there rather than go back to prison . I would just lie there and hope that he would go on and leave me alone . ”,27
+q2929,153988,153993,billy,"“ Tell me again , ”",3
+q2936,154314,154317,billy,"“ Well , ”",1
+q2937,154321,154334,billy,“ we had a can of tuna and a box of macaroni . ”,11
+q2940,154408,154416,billy,“ And gambled away the other half ? ”,6
+q2972,157659,157667,billy,“ Did ja see the afternoon paper ? ”,6
+q2982,158452,158460,billy,“ Anything I can do for you ? ”,6
+q2983,158469,158498,billy,"“ I can see you ’re upset . I just want to know if you need someone to talk to , that ’s what I ’m here for . ”",25
+q2986,158522,158542,billy,“ It ’s the younger ones . They do n’t know what ’s happening . They ’re frightened too . ”,17
+q2996,159460,159468,allen,"“ What s the matter , Billy ? ”",5
+q3002,159645,159652,ragen,“ I vill break your neck ! ”,5
+q3009,159790,159805,ragen,“ I vill let go if you let go and you move back avay . ”,13
+q3012,159867,159874,ragen,"“ I do not need that , ”",5
+q3013,159878,159884,ragen,“ No one took overdose . ”,4
+q3016,160034,160063,billy,"“ If he starts to talk in that Slavic accent , the best thing is to back away from him and let a female nurse deal with him . ”",26
+q3030,160520,160539,ragen,"“ I have not broken bones in long time . Come , Dr. Caul . You are first . ”",14
+q3031,160540,160549,ragen,"“ Why are you doing this , Ragen ? ”",6
+q3032,160550,160562,ragen,“ You have betrayed Billy . Everyone here has betrayed him . ”,9
+q3033,160563,160581,ragen,“ That ’s not true . You know all these problems are because of the Dispatch articles . ”,15
+q3034,160582,160591,ragen,“ I vill not go to Vard Five . ”,7
+q3038,160703,160707,arthur,“ Not Thorazine ! ”,2
+q3055,162166,162192,billy,"“ the cultures subliminal but actual message — that violence against women is an accepted occurance [ sic ] , a commercialized and eroticized commodity ... ”",20
+q3060,162779,162783,billy,“ Billy - U ”,2
+q3061,162795,162802,billy,"“ I ’ll be all right , ”",5
+q3062,162811,162836,billy,“ I ’m sorry I ca n’t be more helpful . But I ’ll be all right when my Arthur and Ragen come back . ”,23
+q3068,162935,162944,billy,“ That ’s okay . We can talk . ”,6
+q3072,163120,163127,billy,"“ I think it ’s changing , ”",5
+q3073,163131,163214,billy,"“ What they call ‘ co - jconsciousness . ’ Its like I ’m piercing coconsciousness with some of the other people . I think it ’s happening gradually . I do n’t think everybody has co - consciousness with everybody else , but things are opening up . Every so often , So - and - so , , knows what ’s going on with So - and - so , and I do n’t know why or ( how . , “",64
+q3083,163594,163598,billy,” He nodded . “,2
+q3088,163691,163697,billy,“ I do n’t know . ”,5
+q3118,164881,164898,billy,“ The Teacher is needed . We have work to do . Your story is important . ”,13
+q3137,166022,166038,billy,"“ You ’re kind of young to be reading the newspapers , are n’t you ? ”",14
+q3155,167785,167836,billy,"“ Basically it ’s a touch of all . .They’re all part of me , and I have to learn to accept that . Their labilities are my abilities . But I am the one responsible for my own actions now , and I want to keep it that way . ”",45
+q3166,168577,168583,billy,“ I know the Bible . ”,4
+q3171,169132,169137,arthur,"“ It is important , ”",3
+q3172,169142,169177,arthur,"“ not to release word of this attack . If those men read nothing about it in the newspapers , .they will be off balance . They will fear that Billy is doing something . ”",30
+q3173,169178,169185,allen,“ Do we tell the writer ? ”,5
+q3174,169189,169198,ragen,"“ No one but Dr. Caul must know , ”",7
+q3175,169202,169223,ragen,"“ Well , the Teacher has his regular one o’clock appointment with the writer . Will the Teacher be there ? ”",18
+q3176,169224,169230,arthur,"“ I do n’t know , ”",5
+q3177,169234,169251,arthur,“ The Teacher is gone . I believe he ’s ashamed of freezing on the bridge . ”,14
+q3178,169252,169261,ragen,“ So what do I tell the writer ? ”,7
+q3179,169262,169268,ragen,"“ You are good talker , ”",4
+q3180,169272,169278,ragen,“ Pretend you are Teacher . ”,4
+q3181,169279,169284,arthur,“ He ’ll know . ”,3
+q3182,169285,169296,arthur,"“ Not if you tell him you ’re the Teacher , ”",9
+q3183,169300,169306,arthur,“ He ’ll believe you . ”,4
+q3184,169307,169312,ragen,“ You mean lie ? ”,3
+q3185,169313,169359,allen,“ It will upset the man if he knows the Teacher has unfused and disappeared . They ’ve become friends . We can not take a chance of jeopardizing the book . Everything must go forward just as before this attempt on Billy ’s life . ”,41
+q3186,169365,169376,allen,“ I never thought you ’d tell me to lie . ”,9
+q3187,169377,169387,arthur,"“ If it ’s done in a good cause , ”",8
+q3188,169391,169406,arthur,"“ to keep someone from being hurt , it ’s not really a lie . ”",12
+q3200,170881,170938,billy,"“ I ’ll check myself into a hospital for a couple of weeks until Dr. Wilbur thinks I can stay in an apartment by myself . I think I can , because even while I ’m having trouble , I ’m still able to function . Then I ’ll start my treatment and follow her guidelines . ”",51
+q3290,174816,174865,billy,"“ You ’re wrong , Billy . This behavior is n’t going to help you . You ’ve been accused of this thing and it might come out bad . But this is n’t the way to behave . We ’re not going to put up with it . ”",44
+q3294,175205,175217,billy,"“ I do n’t want to have it end this way , ”",11
+q3295,175221,175234,billy,“ I ’d rather be dead than have it end this way . ”,11
+q3307,176020,176025,billy,“ rum and Coke party ”,4
+q3319,176442,176445,billy,“ Tommy . ”,1
+q3321,176456,176465,billy,“ I do n’t know who I am . ”,8
+q3334,177948,177951,billy,"“ Well , ”",1
+q3335,177961,178069,billy,"“ you have to be able to want treatment , want help from a person before you can receive it . You have to be trusting of that person . I do n’t know these doctors . I do n’t trust them by what they ’ve told me already . My physicians have stated they do n’t believe in my illness , and that scares me to go back and wait where I ’m not going to be treated . Well , I ’ll receive a treatment , but for another mental illness . My doctors have made it clear they do not believe in multiple personality . ”",99
+q3399,181226,181258,billy,"“ I am going to advise you that although you have the right to participate in these proceedings , you can not be compelled to testify . You may jremain silent . ”",28
+q3406,181334,181338,billy,“ Music therapy ? ”,2
+q3407,181345,181379,billy,“ They took a bunch of us into a room where there was a piano and told us to sit there . There vas no therapist . We just sat around for hours . ”,30
+q3410,181407,181415,billy,“ How would you describe your treatment ? ”,6
+q3411,181416,181442,billy,"“ When I got here , * I was on Ward 22 . A psychologist was /ery rude to me . I went to sleep . ”",19
+q3413,181458,181487,billy,"“ At the Harding Hospital . I kind of believed it , but I really knew it when I saw the videotapes at the Athens Mental Health Center . ”",25
+q3414,181488,181498,billy,"“ Why do you think it happened , Billy ? ”",7
+q3416,181529,181547,billy,“ Could you give us an example of what happens to you when /ou’re a multiple personality ? ”,17
+q3417,181548,181623,billy,"“ Well , it ’s like this . One day I was standing in front of a nirror in my apartment shaving . I ’d had problems . I ’d just noved to Columbus and I felt bad because I did n’t leave home ) n good terms . I was standing there shaving , and it was as if he lights went out . It was real peaceful . When I opened my jyes ,",66
+q3418,181658,181700,billy,"” The courtroom was silent . The judge listened attentively . The woman at the taping equipment looked up at Billy Milligan , her mouth open , eyes staring in amazement . David Belinky rose to cross - examine the witness . “",34
+q3428,182219,182285,billy,"” Judge Kin worthy announced he would take the matter un - ler advisement and render a decision in not more than ten lays . Until then , Milligan would remain at Lima . On December 10 , 1979 , the court made the following find - ngs : 1 . The respondent is a mentally ill person in that his condition represents a substantial disorder of",54
+q3429,182632,182638,billy,"“ altercation with an attendant , ”",4
+q3430,182680,182686,billy,“ subsequently been severely injured . ”,4
+q3434,182995,182998,billy,“ star status ”,2
+q3437,184287,184290,billy,“ team personnel ”,2

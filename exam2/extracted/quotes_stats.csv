@@ -1,0 +1,6 @@
+speaker,quote_count,total_words,mean_words,median_words,min_words,max_words
+billy,268,3750,13.99,7.00,1,99
+arthur,167,2510,15.03,8.00,1,108
+ragen,134,1857,13.86,7.00,1,100
+allen,132,1206,9.14,6.00,1,46
+tommy,84,836,9.95,6.00,1,60
