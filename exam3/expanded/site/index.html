@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Определение жанра русскоязычной прозы по тексту.">
+  <title>Жанр текста</title>
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <p class="course">Цифровые инструменты в филологии</p>
+      <h1>Какого жанра<br>этот текст<span>?</span></h1>
+      <p class="lead">Вставьте отрывок русской прозы или загрузите текстовый файл. Модель предложит три жанра и покажет, какие леммы повлияли на прогноз.</p>
+    </header>
+
+    <div class="columns">
+      <section class="input-panel" aria-labelledby="input-title">
+        <h2 id="input-title">Текст для анализа</h2>
+        <form id="form">
+          <div class="editor-tools">
+            <button type="button" class="link-button" id="choose-file">Загрузить .txt</button>
+            <input id="file" type="file" accept=".txt,text/plain" hidden>
+            <button type="button" class="link-button" id="example">Вставить пример</button>
+          </div>
+          <textarea id="text" aria-label="Текст для анализа" aria-describedby="hint"
+            placeholder="Вставьте текст, чтобы определить жанр…" spellcheck="false"></textarea>
+          <div class="editor-footer">
+            <small id="hint">Для анализа нужно хотя бы 60 русских слов.</small>
+            <output id="word-count" for="text">0 слов</output>
+          </div>
+          <p id="file-name" class="file-name" hidden></p>
+          <div class="actions">
+            <button id="submit" class="submit-button" type="submit">Определить жанр</button>
+            <button type="button" class="link-button" id="clear" hidden>Очистить</button>
+          </div>
+          <p id="error" class="error" role="alert" hidden></p>
+        </form>
+      </section>
+
+      <section class="result-panel" aria-labelledby="result-title" aria-live="polite">
+        <h2 id="result-title">Прогноз</h2>
+        <p id="result-placeholder" class="placeholder">Здесь появятся варианты жанра и оценки модели.</p>
+        <div id="result" hidden>
+          <p id="top-genre" class="top-genre"></p>
+          <p id="uncertainty" class="uncertainty" hidden>Оценки близки или невысоки. Прогноз предварительный.</p>
+          <ol id="scores" class="scores" aria-label="Три наиболее вероятных жанра"></ol>
+          <div id="word-explanation">
+            <h3>Леммы, повлиявшие на первый вариант</h3>
+            <ul id="terms" class="terms"></ul>
+          </div>
+          <p id="analysis-info" class="analysis-info"></p>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <details>
+        <summary>Какие жанры различает модель</summary>
+        <p id="corpus-info"></p>
+        <ul id="genres" class="genres"></ul>
+        <p>Оценки отражают выбор модели среди этих жанров. У смешанного текста может быть несколько подходящих вариантов.</p>
+      </details>
+      <p>Денис Круковер и Яна Морозова</p>
+    </footer>
+  </main>
+</body>
+</html>

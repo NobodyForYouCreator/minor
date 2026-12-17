@@ -1,0 +1,6 @@
+joblib==1.5.3
+numpy==2.3.5
+scipy==1.16.3
+scikit-learn==1.9.0
+pymorphy3==2.0.6
+pymorphy3-dicts-ru==2.4.417150.4580142
